@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyGPT</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- Markdown -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <!-- Highlight JS -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/github-dark.min.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <div class="logo-circle">
+                🎓
+            </div>
+
+            <div>
+                <h2>StudyGPT</h2>
+                <span>Your AI Tutor</span>
+            </div>
+
+        </div>
+
+        <button id="newChatBtn" class="new-chat">
+            <i class="fa-solid fa-plus"></i>
+            New Chat
+        </button>
+
+        <div id="chatHistory" class="chat-history">
+
+        </div>
+
+        <div class="sidebar-footer">
+
+            <div class="footer-card">
+
+                <i class="fa-solid fa-book"></i>
+
+                <div>
+
+                    <h4>Study Only</h4>
+
+                    <p>
+                        Ask academic questions only.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+    <!-- Main -->
+
+    <main class="chat-section">
+
+        <!-- Header -->
+
+        <header class="header">
+
+            <div>
+
+                <h1>StudyGPT</h1>
+
+                <p>
+                    Learn Smarter with AI
+                </p>
+
+            </div>
+
+            <button id="clearBtn">
+
+                <i class="fa-solid fa-trash"></i>
+
+                Clear Chat
+
+            </button>
+
+        </header>
+
+        <!-- Messages -->
+
+        <div id="chatBox" class="chat-box">
+
+            <div class="bot-message welcome">
+
+                <div class="avatar">
+
+                    🎓
+
+                </div>
+
+                <div class="message">
+
+                    <h3>Welcome to StudyGPT 👋</h3>
+
+                    <p>
+                        I answer only study-related questions.
+                    </p>
+
+                    <div class="suggestions">
+
+                        <button class="suggestion">
+                            Explain Binary Search
+                        </button>
+
+                        <button class="suggestion">
+                            What is Newton's Second Law?
+                        </button>
+
+                        <button class="suggestion">
+                            Java OOP Concepts
+                        </button>
+
+                        <button class="suggestion">
+                            SQL JOIN Explained
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Typing -->
+
+        <div id="typing" class="typing">
+
+            <span></span>
+
+            <span></span>
+
+            <span></span>
+
+            <p>StudyGPT is thinking...</p>
+
+        </div>
+
+        <!-- Input -->
+
+        <div class="input-container">
+
+            <textarea
+
+                id="userInput"
+
+                rows="1"
+
+                placeholder="Ask your study question... (Shift + Enter for new line)">
+
+            </textarea>
+
+            <button id="sendBtn">
+
+                <i class="fa-solid fa-paper-plane"></i>
+
+            </button>
+
+        </div>
+
+        <div class="bottom-text">
+
+           
+
+        </div>
+
+    </main>
+
+</div>
+
+<!-- Copy Button Template -->
+
+<template id="copyTemplate">
+
+    <button class="copy-btn">
+
+        <i class="fa-regular fa-copy"></i>
+
+        Copy
+
+    </button>
+
+</template>
+
+<script src="script.js"></script>
+
+</body>
+</html>
